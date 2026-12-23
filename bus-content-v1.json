@@ -1,0 +1,59 @@
+{
+  "app": "com.hudsonbus.app",
+  "format": 1,
+  "revision": 1,
+  "tour": {
+    "b-tablet": "Tap Tablet to pick a route or check your trip. Mini School Bus routes have up to five pickups and one school drop-off."
+  },
+  "routes": {
+    "newyork": [
+      "s3",
+      "s5",
+      "s7",
+      "s14",
+      "s17"
+    ],
+    "philadelphia": [
+      "s66",
+      "s70",
+      "s72",
+      "s74",
+      "s77"
+    ],
+    "miami": [
+      "s125",
+      "s132",
+      "s135",
+      "s137",
+      "s143"
+    ],
+    "houston": [
+      "s172",
+      "s182",
+      "s186",
+      "s189",
+      "s193"
+    ],
+    "lasvegas": [
+      "s225",
+      "s229",
+      "s236",
+      "s238",
+      "s240"
+    ],
+    "losangeles": [
+      "s269",
+      "s273",
+      "s282",
+      "s284",
+      "s289"
+    ]
+  },
+  "dispatch": {
+    "school": "Use yellow lights on approach. Stop, shift into P and open the door to board students.",
+    "coach": "Board in the first city and drop your passengers off in the second.",
+    "village": "Watch for passengers getting on and off along the route.",
+    "rv": "Your passengers may ask for rest breaks between cities.",
+    "shuttle": "Check the pickup points before you leave for the next city."
+  }
+}
